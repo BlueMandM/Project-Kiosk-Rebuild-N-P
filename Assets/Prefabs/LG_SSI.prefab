@@ -481,6 +481,15 @@ MonoBehaviour:
   authorized: {fileID: 7412452443095094300}
   buttonToHideForPhoto: {fileID: 4643609531931977209}
   SSICopyButton: {fileID: 9219069488805048783}
+  currentSSI:
+    avatarPath: 
+    avatar: {fileID: 0}
+    ownerName: 
+    age: 0
+    address: 
+    personalID: 
+    valid: 0
+    authorizedRepresentatives: []
 --- !u!1 &1726837795133966048
 GameObject:
   m_ObjectHideFlags: 0

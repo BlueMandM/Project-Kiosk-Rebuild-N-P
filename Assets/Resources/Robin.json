@@ -1458,7 +1458,7 @@
               "effects": [
                 {
                   "variable": "open_wares_tab",
-                  "value": "Rambolos,BluePort"
+                  "value": "Rambolos,Blueports"
                 },
                 {
                   "variable": "friendship",
@@ -1526,7 +1526,7 @@
               ],
               "requirements": [],
               "nextNodes": [
-                "End_Dialogue"
+                "Robin_D4_Sold_Response"
               ]
             }
           ]

@@ -9,8 +9,10 @@
   "height": 167,
   "hairColor": "Red",
   "eyeColor": "Blue",
-  "ssiProfiles": {
-    "day4_expired_ssi": {
+  "ssiProfiles": [{
+    "key": "day4_expired_ssi",
+    "data": {
+      "avatarPath": "Sprites/Avatars/Lily",
       "ownerName": "Lily",
       "ownerSurname": "",
       "relation": "Self",
@@ -27,9 +29,32 @@
       "credentialStatus": "Expired",
       "isUsable": false,
       "note": "This SSI credential is expired and should not be accepted.",
-      "pID": "123456782"
+      "personalID": "123456782",
+      "valid": false
+    }},{
+        "key": "own",
+    "data": {
+      "avatarPath": "Sprites/Avatars/Lily",
+      "ownerName": "Lily",
+      "ownerSurname": "",
+      "relation": "Self",
+      "age": 32,
+      "above18": true,
+      "address": "88 Willow Apartments",
+      "expiryDate": "2024-01-01",
+      "gender": "Female",
+      "height": 167,
+      "hairColor": "Red",
+      "eyeColor": "Blue",
+      "belongsToCustomer": true,
+      "presentWithCustomer": true,
+      "credentialStatus": "Expired",
+      "isUsable": false,
+      "note": "This SSI credential is expired and should not be accepted.",
+      "personalID": "123456782",
+      "valid": true
     }
-  },
+  }],
   "favouriteItems": [
     "RedWine",
     "SproingelsBlue"
